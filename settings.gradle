@@ -1,0 +1,2 @@
+rootProject.name = "LiveOBSAndroid"
+include ":app"

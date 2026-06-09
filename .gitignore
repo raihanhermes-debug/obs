@@ -1,0 +1,22 @@
+# Gradle files
+.gradle/
+/build/
+*/build/
+
+# Android Studio
+.idea/
+*.iml
+
+# Local configuration
+local.properties
+
+# Generated files
+**/captures/
+**/generated/
+**/out/
+
+# NDK
+obj/
+
+# MacOS
+.DS_Store
